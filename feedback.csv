@@ -17,3 +17,5 @@ timestamp,filename,prediction,confidence,feedback
 2026-04-22T15:34:16.810171,image.jpeg,poisonous,0.9502,no
 2026-04-22T15:34:57.895603,image.jpeg,poisonous,0.7517,yes
 2026-04-22T15:34:59.391439,image.jpeg,poisonous,0.7517,no
+2026-04-22T18:16:59.477952,cv (12).jpg,poisonous,0.7700,yes
+2026-04-22T18:17:01.501953,cv (12).jpg,poisonous,0.7700,no

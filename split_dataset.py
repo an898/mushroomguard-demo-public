@@ -5,7 +5,6 @@ from pathlib import Path
 
 random.seed(42)
 
-# CHANGE THIS if needed
 SOURCE_DIR = "crops"
 OUTPUT_DIR = "data"
 

@@ -4,7 +4,6 @@ import shutil
 
 BASE_DIR = Path(__file__).resolve().parent
 
-# Busca el dataset donde realmente están las carpetas de especies
 CANDIDATE_ROOTS = [
     BASE_DIR / "species_dataset" / "data" / "data",
     BASE_DIR / "species_dataset" / "data",
@@ -14,10 +13,8 @@ CANDIDATE_ROOTS = [
 OUTPUT_ROOT = BASE_DIR / "reference_species"
 REPORT_CSV = BASE_DIR / "species_grouping_report.csv"
 
-# Cambia a True si quieres copiar físicamente las carpetas a reference_species/
 COPY_FOLDERS = True
 
-# Clasificación conservadora: solo lo bastante claro va a edible o poisonous.
 EDIBLE_EXACT = {
     "almond_mushroom",
     "amethyst_chanterelle",
